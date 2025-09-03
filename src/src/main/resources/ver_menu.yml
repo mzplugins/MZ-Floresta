@@ -1,0 +1,97 @@
+# Configurações do menu /floresta ver
+titulo: '&8Floresta'
+
+# Tamanho do inventário. Deve ser um múltiplo de 9 (9, 18, 27, 36, 45, 54).
+tamanho: 27
+
+# Definição de cada item que aparecerá no menu.
+itens:
+  arvore_carvalho:
+    slots: [10]
+    material: 'OAK_SAPLING'
+    nome: '&aÁrvore de Carvalho'
+    lore:
+      - '&7árvore comum encontrada'
+      - '&7em florestas e planíces.'
+      - ''
+      - '&7Recompensas possíveis:'
+      - '&7 - x1 Key Basica'
+      - '&7 - x1 Key Rara'
+      - '&7 - x1 Fragmento de Carvão'
+      - '&7 - x1 Abóbora Plantável'
+
+  arvore_betula:
+    slots: [11]
+    material: 'BIRCH_SAPLING'
+    nome: '&aÁrvore de Bétula'
+    lore:
+      - '&7árvore comum encontrada'
+      - '&7em florestas e planíces.'
+      - ''
+      - '&7Recompensas possíveis:'
+      - '&7 - x2 Key Basica'
+      - '&7 - x2 Key Rara'
+      - '&7 - x1 Fragmento de Lápis'
+      - '&7 - x1 Abóbora Plantável'
+      - '&7 - x1 Cacau Plantável'
+
+  arvore_abeto:
+    slots: [12]
+    material: 'SPRUCE_SAPLING'
+    nome: '&aÁrvore de Abeto'
+    lore:
+      - '&7árvore comum encontrada'
+      - '&7em florestas frias.'
+      - ''
+      - '&7Recompensas possíveis:'
+      - '&7 - x3 Key Basica'
+      - '&7 - x3 Key Rara'
+      - '&7 - x1 Fragmento de Redstone'
+      - '&7 - x3 Abóbora Plantável'
+      - '&7 - x3 Baterias'
+      - '&7 - x2 Cacau Plantável'
+
+  arvore_jungle:
+    slots: [13]
+    material: 'JUNGLE_SAPLING'
+    nome: '&aÁrvore de Jungle'
+    lore:
+      - '&7árvore comum encontrada'
+      - '&7em florestas tropicais.'
+      - ''
+      - '&7Recompensas possíveis:'
+      - '&7 - x6 Key Basica'
+      - '&7 - x5 Key Rara'
+      - '&7 - x1 Fragmento de Ouro'
+      - '&7 - x5 Abóbora Plantável'
+      - '&7 - x6 Baterias'
+      - '&7 - x3 Cacau Plantável'
+
+  arvore_acacia:
+    slots: [14]
+    material: 'ACACIA_SAPLING'
+    nome: '&aÁrvore de Ácacia'
+    lore:
+      - '&7árvore comum encontrada'
+      - '&7em savanas.'
+      - ''
+      - '&7Recompensas possíveis:'
+      - '&7 - x10 Key Basica'
+      - '&7 - x8 Key Rara'
+      - '&7 - x1 Fragmento de Esmeralda'
+      - '&7 - x9 Abóbora Plantável'
+      - '&7 - x8 Baterias'
+      - '&7 - x5 Cacau Plantável'
+      - '&7 - x2 Key Épica'
+      - '&7 - x1 Caixa Mítica'
+
+  arvore_carvalho_escuro:
+    slots: [15]
+    material: 'DARK_OAK_SAPLING'
+    nome: '&aÁrvore de Ácacia'
+    lore:
+      - '&7árvore comum encontrada'
+      - '&7em florestas escuras.'
+      - ''
+      - '&7Recompensas possíveis:'
+      - '&7 - ???'

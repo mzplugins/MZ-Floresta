@@ -1,0 +1,25 @@
+name: MZ-Floresta
+version: 1.0.0
+main: br.com.mz.Main
+api-version: '1.20'
+description: Plugin identical to the /floresta plugin of the nerdzone server.
+author: MZ Plugins
+commands:
+  floresta:
+    description: Principal command for MZ-Floresta
+    aliases: [forest]
+    permission: mz-floresta.go
+    permission-message: Você não tem permissão para usar este comando.
+permissions:
+  mz-floresta.*:
+    description: Allow access to go to forest and manage adm configurations.
+    default: op
+    children:
+      mz-floresta.go: true
+      mz-floresta.admin: true
+  mz-floresta.go:
+    description: Allow access to go to forest
+    default: false
+  mz-floresta.admin:
+    description: Allow access to admin commands.
+    default: false

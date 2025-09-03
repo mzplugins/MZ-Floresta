@@ -1,0 +1,121 @@
+#--------------------------------------------#
+#    CONFIGURAÇÃO DAS ÁRVORES CUSTOMIZADAS   #
+#--------------------------------------------#
+arvores_customizadas:
+  carvalho:
+    item_muda: 'OAK_SAPLING'
+    chance_spawn: 90
+    chance_muda_arvore_seguinte: 40 # 0-100
+    altura_maxima: 8
+    drops:
+      key_basica:
+        comando: 'give %player% minecraft:tripwire_hook[custom_name={"color":"gray", "text":"Chave Básica"}] 1'
+        chance: 30
+      key_rara:
+        comando: 'give %player% minecraft:tripwire_hook[custom_name={"color":"gray", "text":"Chave Rara"}] 1'
+        chance: 15
+      fragmento_carvao:
+        comando: 'floresta give frag carvao %player% 1'
+        chance: 5
+      abobora_plantavel:
+        comando: 'give %player% minecraft:pumpkin_seeds[custom_name={"color":"green", "text":"Abóbora Plantavel"}] 1'
+        chance: 1
+  betula:
+    item_muda: 'BIRCH_SAPLING'
+    chance_spawn: 7
+    chance_muda_arvore_seguinte: 5
+    altura_maxima: 8
+    drops:
+      key_basica:
+        comando: 'give %player% minecraft:tripwire_hook[custom_name={"color":"gray", "text":"Chave Básica"}] 2'
+        chance: 30
+      key_rara:
+        comando: 'give %player% minecraft:tripwire_hook[custom_name={"color":"gray", "text":"Chave Rara"}] 2'
+        chance: 15
+      fragmento_lapis:
+        comando: 'floresta give frag lapis %player% 1'
+        chance: 7
+      abobora_plantavel:
+        comando: 'give %player% minecraft:pumpkin_seeds[custom_name={"color":"green", "text":"Abóbora Plantavel"}] 2'
+        chance: 2
+      cacau_plantavel:
+        comando: 'give %player% minecraft:pumpkin_seeds[custom_name={"color":"green", "text":"Cacau Plantavel"}] 1'
+        chance: 1
+  abeto:
+    item_muda: 'SPRUCE_SAPLING'
+    chance_spawn: 3
+    chance_muda_arvore_seguinte: 10
+    altura_maxima: 16
+    drops:
+      key_basica:
+        comando: 'give %player% minecraft:tripwire_hook[custom_name={"color":"gray", "text":"Chave Básica"}] 3'
+        chance: 30
+      key_rara:
+        comando: 'give %player% minecraft:tripwire_hook[custom_name={"color":"gray", "text":"Chave Rara"}] 3'
+        chance: 15
+      fragmento_redstone:
+        comando: 'floresta give frag redstone %player% 1'
+        chance: 7
+      abobora_plantavel:
+        comando: 'give %player% minecraft:pumpkin_seeds[custom_name={"color":"green", "text":"Abóbora Plantavel"}] 2'
+        chance: 2
+      baterias:
+        comando: 'floresta give bateria 3 %player% 1'
+        chance: 2
+      cacau_plantavel:
+        comando: 'give %player% minecraft:pumpkin_seeds[custom_name={"color":"green", "text":"Cacau Plantavel"}] 2'
+        chance: 1
+  jungle:
+    item_muda: 'JUNGLE_SAPLING'
+    chance_spawn: 0
+    chance_muda_arvore_seguinte: 15
+    altura_maxima: 16
+    drops:
+      key_basica:
+        comando: 'give %player% minecraft:tripwire_hook[custom_name={"color":"gray", "text":"Chave Básica"}] 6'
+        chance: 30
+      key_rara:
+        comando: 'give %player% minecraft:tripwire_hook[custom_name={"color":"gray", "text":"Chave Rara"}] 5'
+        chance: 15
+      fragmento_ouro:
+        comando: 'floresta give frag ouro %player% 1'
+        chance: 7
+      abobora_plantavel:
+        comando: 'give %player% minecraft:pumpkin_seeds[custom_name={"color":"green", "text":"Abóbora Plantavel"}] 5'
+        chance: 2
+      baterias:
+        comando: 'floresta give bateria 6 %player% 1'
+        chance: 2
+      cacau_plantavel:
+        comando: 'give %player% minecraft:pumpkin_seeds[custom_name={"color":"green", "text":"Cacau Plantavel"}] 3'
+        chance: 1
+  acacia:
+    item_muda: 'ACACIA_SAPLING'
+    chance_spawn: 0
+    chance_muda_arvore_seguinte: 15
+    altura_maxima: 16
+    drops:
+      key_basica:
+        comando: 'give %player% minecraft:tripwire_hook[custom_name={"color":"gray", "text":"Chave Básica"}] 10'
+        chance: 30
+      key_rara:
+        comando: 'give %player% minecraft:tripwire_hook[custom_name={"color":"gray", "text":"Chave Rara"}] 8'
+        chance: 15
+      fragmento_esmeralda:
+        comando: 'floresta give frag esmeralda %player% 1'
+        chance: 7
+      abobora_plantavel:
+        comando: 'give %player% minecraft:pumpkin_seeds[custom_name={"color":"green", "text":"Abóbora Plantavel"}] 9'
+        chance: 2
+      baterias:
+        comando: 'floresta give bateria 8 %player% 1'
+        chance: 2
+      cacau_plantavel:
+        comando: 'give %player% minecraft:pumpkin_seeds[custom_name={"color":"green", "text":"Cacau Plantavel"}] 5'
+        chance: 1
+      key_epica:
+        comando: 'give %player% minecraft:tripwire_hook[custom_name={"color":"purple", "text":"Chave Épica"}] 2'
+        chance: 1
+      caixa_mitica:
+        comando: 'give %player% minecraft:golden_block[custom_name={"color":"gold", "text":"Caixa mitica"}] 1'
+        chance: 1

@@ -1,0 +1,42 @@
+# Catálogo de todos os fragmentos customizados do plugin.
+# O nome da seção (ex: 'carvao', 'lapis') será o <type> usado no comando.
+fragmentos:
+  carvao:
+    # ID único deste fragmento. Será salvo na NBT tag do item. Use um gerador de GUID/UUID.
+    id_unico: "f81d4fae-7dec-11d0-a765-00a0c91e6bf6"
+    # Material do item. Para cabeças customizadas, use PLAYER_HEAD.
+    material: 'NETHER_STAR'
+    # Se o material for PLAYER_HEAD, use esta textura da skin (valor da Base64 do site minecraft-heads.com).
+    # Se o material não for PLAYER_HEAD, esta linha é ignorada.
+    textura_head: ""
+    nome: '&8Fragmento de Carvão'
+    lore:
+      - '&7Use esse fragmento para subir de rank!'
+  lapis:
+    id_unico: "123e4567-e89b-12d3-a456-426614174000"
+    material: 'NETHER_STAR'
+    textura_head: ""
+    nome: '&9Fragmento de Lápis'
+    lore:
+      - '&7Use esse fragmento para subir de rank!'
+  redstone:
+    id_unico: "a1b2c3d4-e5f6-a7b8-c9d0-e1f2a3b4c5d6"
+    material: 'NETHER_STAR'
+    textura_head: ""
+    nome: '&cFragmento de Redstone'
+    lore:
+      - '&7Use esse fragmento para subir de rank!'
+  ouro:
+    id_unico: "192b60c0-a578-4e82-b1a4-d82b24e6c0aa"
+    material: 'NETHER_STAR'
+    textura_head: ""
+    nome: '&6Fragmento de Ouro'
+    lore:
+      - '&7Use esse fragmento para subir de rank!'
+  esmeralda:
+    id_unico: "572d054f-146a-42d6-be92-20e2d5926c45"
+    material: 'NETHER_STAR'
+    textura_head: ""
+    nome: '&aFragmento de Esmeralda'
+    lore:
+      - '&7Use esse fragmento para subir de rank!'

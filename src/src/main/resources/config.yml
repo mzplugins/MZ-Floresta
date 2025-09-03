@@ -1,0 +1,21 @@
+floresta:
+  distancia_minima_entre_arvores: 7
+  pode_usar_enxaida: true  # Se o uso da enxada na area da floresta será permitido ou não
+  repopulacao_automatica:
+    ativada: true
+    intervalo_minutos: 30
+  spawn:
+    world: world
+    x: 0
+    y: 0
+    z: 0
+  area:
+    world: world
+    inicio:
+      x: 0
+      y: 0
+      z: 0
+    fim:
+      x: 0
+      y: 0
+      z: 0
